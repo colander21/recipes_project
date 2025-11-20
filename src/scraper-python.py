@@ -87,12 +87,20 @@ def scrape_recipe(recipe):
 def recipes_to_csv(data):
     df = pd.DataFrame(data).transpose()
     print(df)
+<<<<<<< HEAD
     df.to_csv('../data/recipes_dup.csv', index=False)
+=======
+    df.to_csv('/../data/recipes_dup.csv', index=False)
+>>>>>>> master
 
 
 if __name__ == '__main__':
     catagories = first_scrape()
+<<<<<<< HEAD
     recipes = scrape_catagory(catagories[:1000])
+=======
+    recipes = scrape_catagory(catagories[:10])
+>>>>>>> master
     recipe_data = scrape_recipe(recipes)
     recipes_to_csv(recipe_data)
     

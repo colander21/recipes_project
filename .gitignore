@@ -1,3 +1,8 @@
 /data
+<<<<<<< HEAD
 .env
 dup.py
+=======
+notes.txt
+.env
+>>>>>>> master
